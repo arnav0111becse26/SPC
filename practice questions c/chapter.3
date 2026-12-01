@@ -1,0 +1,116 @@
+// q-1What will be the output of this program?
+int a = 10;
+if (a = 11)
+ printf("I am 11");
+else
+ printf("I am not 11"); 
+
+ /*output will i am 11 because = is assignment operator and inside a =11 its is true and non
+  zero value it will print*/
+
+
+
+  //Write a program to determine whether a student has passed or failed. To pass, a
+student requires a total of 40% and at least 33% in each subject. Assume there are
+three subjects and take the marks as input from the us
+
+#include<stdio.h>
+int main(){
+    int marks1 ,marks2 , marks3;
+    printf("enter marks1; \n");
+    scanf("%d" , &marks1);
+    printf("enter marks2; \n");
+    scanf("%d" , &marks2);
+    printf("enter marks3; \n");
+    scanf("%d" , &marks3);
+    printf("the marks are %d %d and %d" , marks1 , marks2 , marks3);
+
+  if(marks1<33 || marks2<33 || marks3<33){
+    printf("you are failed due to less marks in individual subject");
+  }
+  else if ( (marks1 + marks2 + marks3) /3 <40){
+    printf("you are failed due to less percentage");
+  }   
+  else{
+    printf("you are passed");
+  }
+  return 0;
+  
+}
+
+*/Calculate income tax paid by an employee to the government as per the slabs
+mentioned below:
+Income Slab Tax
+2.5 - 5.0L 5%
+5.0L - 10.0L 20%
+Above 10.0L 30%
+Note that there is no tax below 2.5L. Take income amount as an input from the user. /**/
+
+#include<stdio.h>
+int main(){
+    int income ;
+    float tax=0;
+    printf("enter income" );
+    scanf("%d" , &income);
+
+    if(income<250000){
+        tax = 0;
+    }
+    else if(income>250000 && income<=500000){
+        tax = 0.05*(income -250000);
+    }
+    else if(income>500000 && income<=100000){
+        tax = 0.05*(500000 - 250000) + 0.02*(income - 500000);
+    }
+   else{
+        tax =0.05*(500000 - 250000) + 0.02*(100000 - 500000) + 0.03*(income - 1000000);
+    }
+    printf("the tax you need to pay is %f" , tax);
+    return 0;
+       
+}
+
+//to check the leap year
+#include<stdio.h>
+int main(){
+    int year;
+    printf("enter the year : \n");
+    scanf("%d" , &year);
+    if((year %4 ==0 && year %100 !=0) ||  year %400 ==0){
+        printf("this is leap year");
+    }
+    else{
+        printf("this is not leap year");
+    }
+    return 0;
+}
+
+//check the character and its asci value of upper case and lower case
+#include<stdio.h>
+int main(){
+     char ch = 'g';
+     printf("the character is %c\n");
+     printf("the value of character is %d\n", ch);
+     if(ch>=97 && ch<=122){
+        printf("the character is lower case");
+    }
+     else{
+        printf("the character is upper case");
+     }
+     return 0;
+}
+// to check among 3 greatest of all
+#include<stdio.h>
+int main(){
+    int a=20 , b=200 , c=80;
+    if(a>b && a>c){
+    printf("the greatesst of all is %d" , a);
+    }
+     else if(b>a && b>c){
+    printf("the greatesst of all is %d" , b);
+    }
+    if(c>a && c>b){
+    printf("the greatesst of all is %d" , c);
+    }
+    return 0;
+}
